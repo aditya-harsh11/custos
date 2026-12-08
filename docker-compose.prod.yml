@@ -1,0 +1,29 @@
+# Production overlay for the Compute Engine VM, used by deploy/deploy.sh:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+# Caddy takes ports 80 and 443 and adds HTTPS; the app port is not published.
+services:
+  backend:
+    environment:
+      APP_ENV: production
+
+  frontend:
+    ports: !reset []
+
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    depends_on:
+      - frontend
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

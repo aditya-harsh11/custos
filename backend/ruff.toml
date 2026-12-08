@@ -1,0 +1,3 @@
+# Lets ruff sort `app` imports the same way from the repo root (CI) and from backend/.
+[lint.isort]
+known-first-party = ["app"]

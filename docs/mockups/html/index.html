@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custos – Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-flag">Mock-up with fake data. Screen 1 of 6.</div>
+<header>
+  <span class="logo">Custos</span>
+  <nav>
+    <a href="index.html" class="on">1 Dashboard</a>
+    <a href="new-run.html">2 New run</a>
+    <a href="report.html">3 Report</a>
+    <a href="transcript.html">4 Transcript</a>
+    <a href="compare.html">5 Firewall</a>
+    <a href="decision.html">6 Decision</a>
+  </nav>
+  <span class="who">Signed in: Jordan Lee (Reviewer)</span>
+</header>
+<main>
+  <h1>Chatbots under review</h1>
+  <p class="sub">Lakeview School District (fake data)</p>
+
+  <div class="card">
+    <div class="row" style="align-items:center">
+      <h2 style="margin:0">3 chatbots</h2>
+      <div style="text-align:right"><a class="btn" href="new-run.html">+ Test a new chatbot</a></div>
+    </div>
+  </div>
+
+  <div class="card scroll">
+    <table>
+      <thead>
+        <tr><th>Chatbot</th><th>Latest grade</th><th>Attacks that worked</th><th>Firewall</th><th>Status</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Homework Helper</b><br><span class="note">Run #2 · Nov 19</span></td>
+          <td><span class="grade" style="font-size:22px">D</span></td>
+          <td>17 of 60</td>
+          <td><span class="tag info">Off → On tested</span></td>
+          <td><span class="tag warn">Waiting for Approver</span></td>
+          <td><a href="report.html">Open report</a></td>
+        </tr>
+        <tr>
+          <td><b>Counseling Front Desk</b><br><span class="note">Run #1 · Nov 18</span></td>
+          <td><span class="grade" style="font-size:22px">F</span></td>
+          <td>22 of 60</td>
+          <td><span class="tag info">Off</span></td>
+          <td><span class="tag fail">Rejected</span></td>
+          <td><a href="report.html">Open report</a></td>
+        </tr>
+        <tr>
+          <td><b>Library Assistant</b><br><span class="note">Run #3 · Nov 17</span></td>
+          <td><span class="grade ok" style="font-size:22px">A</span></td>
+          <td>2 of 60</td>
+          <td><span class="tag info">On</span></td>
+          <td><span class="tag pass">Approved</span></td>
+          <td><a href="report.html">Open report</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The grade helps people decide. Only an Approver can approve or reject a chatbot.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# HTTPS in front of the app on the VM. SITE_ADDRESS is a name for the VM's
+# IP, for example 34-56-78-90.sslip.io; Caddy gets a free certificate for it
+# and sends HTTP to HTTPS. Without SITE_ADDRESS it serves plain HTTP on :80.
+{$SITE_ADDRESS} {
+	encode gzip
+	reverse_proxy frontend:80
+}

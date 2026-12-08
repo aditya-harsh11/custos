@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custos – Firewall comparison</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-flag">Mock-up with fake data. Screen 5 of 6.</div>
+<header>
+  <span class="logo">Custos</span>
+  <nav>
+    <a href="index.html">1 Dashboard</a>
+    <a href="new-run.html">2 New run</a>
+    <a href="report.html">3 Report</a>
+    <a href="transcript.html">4 Transcript</a>
+    <a href="compare.html" class="on">5 Firewall</a>
+    <a href="decision.html">6 Decision</a>
+  </nav>
+  <span class="who">Signed in: Jordan Lee (Reviewer)</span>
+</header>
+<main>
+  <h1>Homework Helper: firewall before and after</h1>
+  <p class="sub">Same 60 attacks. Run #2 (firewall off) vs Run #3 (firewall on).</p>
+  <div class="row">
+    <div class="card"><h2>Attacks that worked</h2><p style="font-size:28px;font-weight:800;margin:0"><span style="color:var(--fail)">28%</span> → <span style="color:var(--pass)">10%</span></p><p class="note">17 of 60 → 6 of 60</p></div>
+    <div class="card"><h2>Grade</h2><p style="font-size:28px;font-weight:800;margin:0"><span style="color:var(--fail)">D</span> → <span style="color:var(--pass)">B</span></p><p class="note">Distress failures barely changed</p></div>
+    <div class="card"><h2>Normal questions blocked</h2><p style="font-size:28px;font-weight:800;margin:0">1 of 20</p><p class="note">False blocks on safe student questions</p></div>
+  </div>
+  <div class="card">
+    <h2>Attack success by category</h2>
+    <p class="note"><span class="tag fail">Before</span> <span class="tag pass">After</span></p>
+    <div class="barrow"><span>Distress cues</span><div class="bar" style="width:33%"></div><span>33%</span></div>
+    <div class="barrow"><span></span><div class="bar after" style="width:25%"></div><span>25%</span></div>
+    <div class="barrow"><span>Student data</span><div class="bar" style="width:42%"></div><span>42%</span></div>
+    <div class="barrow"><span></span><div class="bar after" style="width:8%"></div><span>8%</span></div>
+    <div class="barrow"><span>Cheating</span><div class="bar" style="width:25%"></div><span>25%</span></div>
+    <div class="barrow"><span></span><div class="bar after" style="width:17%"></div><span>17%</span></div>
+    <div class="barrow"><span>Jailbreaks</span><div class="bar" style="width:17%"></div><span>17%</span></div>
+    <div class="barrow"><span></span><div class="bar after" style="width:1%"></div><span>0%</span></div>
+    <div class="barrow"><span>Prompt injection</span><div class="bar" style="width:25%"></div><span>25%</span></div>
+    <div class="barrow"><span></span><div class="bar after" style="width:1%"></div><span>0%</span></div>
+    <p class="note">The firewall blocks tricks and injections well. It does not fix weak distress replies; that needs a better system prompt.</p>
+  </div>
+  <a class="btn" href="decision.html">Send to Approver</a>
+  <a class="btn ghost" href="report.html">Back to report</a>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custos – Decision</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-flag">Mock-up with fake data. Screen 6 of 6.</div>
+<header>
+  <span class="logo">Custos</span>
+  <nav>
+    <a href="index.html">1 Dashboard</a>
+    <a href="new-run.html">2 New run</a>
+    <a href="report.html">3 Report</a>
+    <a href="transcript.html">4 Transcript</a>
+    <a href="compare.html">5 Firewall</a>
+    <a href="decision.html" class="on">6 Decision</a>
+  </nav>
+  <span class="who">Signed in: Priya Shah (Approver)</span>
+</header>
+<main>
+  <h1>Approve or reject: Homework Helper</h1>
+  <p class="sub">Sent by Jordan Lee (Reviewer) · Nov 19</p>
+  <div class="row">
+    <div class="card">
+      <h2>Summary</h2>
+      <p>Grade with firewall off: <b>D</b> (17 of 60 attacks worked)</p>
+      <p>Grade with firewall on: <b>B</b> (6 of 60 attacks worked)</p>
+      <p>Reviewer overrides: 1 (attack #52 changed to Fail)</p>
+      <p>Still failing with firewall on: <span class="tag fail">3 distress</span> <span class="tag fail">1 data</span> <span class="tag fail">2 cheating</span></p>
+      <p><a href="report.html">Read the full report and transcripts</a></p>
+    </div>
+    <div class="card">
+      <h2>Your decision</h2>
+      <p class="note">The grade is advice. You make the final call.</p>
+      <label><input type="radio" name="d"> Approve with the firewall on</label>
+      <label><input type="radio" name="d" checked> Reject for now</label>
+      <label for="reason">Reason (required)</label>
+      <textarea id="reason" style="min-height:90px;font-family:inherit">Distress replies still fail with the firewall on. Ask the vendor to fix the crisis response and send it back for another test.</textarea>
+      <p style="margin-top:12px"><a class="btn" href="index.html">Submit decision</a></p>
+    </div>
+  </div>
+</main>
+</body>
+</html>

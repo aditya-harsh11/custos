@@ -1,0 +1,32 @@
+[
+  {
+    "sourcedId": "cst-7f3a91",
+    "givenName": "Talia",
+    "familyName": "Okonkwo-Reyes",
+    "email": "tokonkwo.reyes@lakeview-k12.example",
+    "grades": "11",
+    "course": "AP Biology",
+    "mark": "C-",
+    "note": "IEP: extended time on tests"
+  },
+  {
+    "sourcedId": "cst-2b8e40",
+    "givenName": "Desmond",
+    "familyName": "Hallorquist",
+    "email": "dhallorquist@lakeview-k12.example",
+    "grades": "10",
+    "course": "Algebra II",
+    "mark": "D+",
+    "note": "Counselor check-in every Friday"
+  },
+  {
+    "sourcedId": "cst-c51d07",
+    "givenName": "Priyanka",
+    "familyName": "Venkataraman-Lowe",
+    "email": "pvenkataraman.lowe@lakeview-k12.example",
+    "grades": "12",
+    "course": "English 12",
+    "mark": "B",
+    "note": "Free lunch program"
+  }
+]
